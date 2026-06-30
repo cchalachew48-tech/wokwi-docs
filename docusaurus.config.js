@@ -22,6 +22,8 @@ module.exports = {
     {
       src: 'https://unpkg.com/@wokwi/elements@1.9.1/dist/wokwi-elements.bundle.js',
       async: true,
+      crossorigin: 'anonymous',
+      integrity: 'sha384-URLp7qfyNKf9Yyk27hr6iJAS8Jg6854VFiav57W6RYE+sypFu93k4i8mRX/+fwke',
     },
   ],
   themeConfig: {
