@@ -4,6 +4,7 @@ function getCommitSha() {
   try {
     return execSync('git rev-parse --short HEAD').toString().trim();
   } catch (e) {
+    console.warn('Failed to get commit SHA:', e.message);
     return 'unknown';
   }
 }

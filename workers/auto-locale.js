@@ -39,7 +39,12 @@ function pickLanguage(langs, supportedLangs, defaultLang) {
 }
 
 addEventListener('fetch', (event) => {
-  event.respondWith(handleRequest(event.request).catch((err) => new Response({ status: 500 })));
+  event.respondWith(
+    handleRequest(event.request).catch((err) => {
+      console.error('Request handling failed:', err);
+      return new Response('Internal Server Error', { status: 500 });
+    }),
+  );
 });
 
 /**
